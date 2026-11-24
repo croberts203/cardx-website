@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Dx</title>
+<meta name="description" content="Car Dx reads your car's codes, runs guided tests, listens to the engine and asks the right questions, then ranks the likely causes and shows how to confirm each one.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Car Dx home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#d7202f"/><path d="M4 18h4l2-7 3 12 2-8 2 4h2l1.5-2 1.5 2h7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Car Dx
+    </a>
+    <a class="link hide-s" href="#how">How it works</a>
+    <a class="link hide-s" href="#checks">What it checks</a>
+    <a class="link hide-s" href="#faq">FAQ</a>
+    <a class="link" href="support.html">Support</a>
+    <a class="btn" href="#join">Join the beta</a>
+  </div>
+</nav>
+
+<header class="band hero">
+  <div class="wrap">
+    <h1 class="hero-title">Car Dx works out what's wrong with your car the way a good mechanic does.</h1>
+    <div>
+      <p class="lead">Plug an inexpensive Bluetooth adapter into the port under your dashboard. Car Dx reads the codes, runs guided tests, listens to the engine and asks the right questions. Then it ranks the likely causes and shows you how to confirm each one before you buy parts.</p>
+    </div>
+    <div>
+      <div class="ctas">
+        <a class="btn" href="#join">Join the iPhone beta</a>
+        <a class="btn ghost" href="#how">See how it works</a>
+      </div>
+      <p class="note">In testing on iPhone. Works with any ELM327-compatible Bluetooth LE or Wi-Fi adapter on 1996-and-newer cars.</p>
+    </div>
+  </div>
+</header>
+
+<section class="band bench" aria-label="Car Dx at work">
+  <div class="wrap">
+    <div class="phone" role="img" aria-label="Car Dx screen ranking likely causes: vacuum leak 82 percent, dirty mass air flow sensor 7 percent, low fuel pressure 4 percent">
+      <div class="screen">
+        <div class="status"><span>9:41</span><span>Adapter connected</span></div>
+        <div class="t">Likely causes</div>
+        <div class="s">Codes P0171 + P0174 · idle and 2,500 rpm tests · 4 answers</div>
+        <div id="causes"></div>
+      </div>
+    </div>
+    <div class="trace">
+      <h3>It listens for the missing beat</h3>
+      <p>At idle, every cylinder sends a pulse down the exhaust. Car Dx follows each one. When the same pulse comes up weak every cycle, that's one cylinder misfiring, often before the check-engine light catches it.</p>
+      <div class="fig" id="scope" aria-label="Exhaust pulse trace with every fourth pulse weak"><svg id="scopeSvg" role="img"></svg></div>
+      <div class="legend"><span>Healthy firing</span><span class="weak">Weak cylinder, same slot every cycle</span></div>
+    </div>
+  </div>
+</section>
+<p class="band" style="padding-block:10px 0;font-size:13.5px;color:var(--dim)"><span class="wrap" style="display:block">Screen shows the app's built-in demo car.</span></p>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>Three steps, about fifteen minutes</h2>
+    <div class="steps">
+      <div class="step">
+        <svg viewBox="0 0 240 150" aria-hidden="true">
+          <rect x="0" y="0" width="240" height="150" rx="14" fill="var(--panel)"/>
+          <path d="M20 110 Q20 64 70 60 L170 60 Q220 64 220 110 Z" fill="var(--line)"/>
+          <rect x="88" y="78" width="64" height="26" rx="5" fill="var(--bench)"/>
+          <g fill="#555b62"><rect x="95" y="84" width="4" height="5"/><rect x="103" y="84" width="4" height="5"/><rect x="111" y="84" width="4" height="5"/><rect x="119" y="84" width="4" height="5"/><rect x="127" y="84" width="4" height="5"/><rect x="135" y="84" width="4" height="5"/></g>
+          <rect x="96" y="36" width="48" height="40" rx="7" fill="#d7202f"/>
+          <rect x="104" y="44" width="10" height="4" rx="2" fill="#fff"/>
+          <circle cx="134" cy="46" r="3" fill="#ffc629"/>
+          <path d="M150 30 q10 -10 20 0 M155 22 q15 -15 30 0" fill="none" stroke="var(--dim)" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div><h3>Plug in</h3><p>The OBD-II port sits under the dashboard on every car sold in the US since 1996. Turn the ignition on and Car Dx finds the adapter, whatever the brand.</p></div>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 240 150" aria-hidden="true">
+          <rect x="0" y="0" width="240" height="150" rx="14" fill="var(--panel)"/>
+          <rect x="78" y="14" width="84" height="122" rx="14" fill="var(--bench)"/>
+          <rect x="86" y="24" width="68" height="102" rx="8" fill="#10161b"/>
+          <path d="M90 82 h8 l4 -22 l5 36 l5 -26 l4 12 h6 l3 -6 l3 6 h18" fill="none" stroke="#eef0f2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+          <rect x="92" y="104" width="56" height="7" rx="3.5" fill="#0a0e11"/><rect x="92" y="104" width="38" height="7" rx="3.5" fill="#d7202f"/>
+          <path d="M40 62 q-14 13 0 26 M28 54 q-24 21 0 42" fill="none" stroke="var(--dim)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M200 62 q14 13 0 26 M212 54 q24 21 0 42" fill="none" stroke="var(--dim)" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div><h3>Run the checks</h3><p>Read codes and the car's own self-tests, then follow spoken prompts: idle, hold 2,500 rpm, crank, record a noise. Answer a few questions, picked one at a time for what they'll tell it.</p></div>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 240 150" aria-hidden="true">
+          <rect x="0" y="0" width="240" height="150" rx="14" fill="var(--panel)"/>
+          <g>
+            <rect x="40" y="28" width="160" height="22" rx="5" fill="var(--bg)"/><rect x="40" y="28" width="118" height="22" rx="5" fill="#d7202f"/>
+            <rect x="40" y="62" width="160" height="22" rx="5" fill="var(--bg)"/><rect x="40" y="62" width="44" height="22" rx="5" fill="#5aa9f2"/>
+            <rect x="40" y="96" width="160" height="22" rx="5" fill="var(--bg)"/><rect x="40" y="96" width="24" height="22" rx="5" fill="#5aa9f2"/>
+          </g>
+          <circle cx="196" cy="39" r="17" fill="var(--bench)"/>
+          <path d="M188 39 l6 6 l11 -12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div><h3>Confirm the cause</h3><p>Every likely cause comes with the evidence for and against it, and a check you can do yourself. Mark what you find and the ranking updates. Then share a one-page report with your mechanic.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band checks" id="checks">
+  <div class="wrap cols">
+    <div>
+      <h2>A differential, not a code lookup</h2>
+      <p>A trouble code says what the car noticed, not what broke. P0171 can be a cracked hose, a dirty sensor or a tired fuel pump. Car Dx weighs every piece of evidence for and against each cause, and marks down causes that can't explain what it found.</p>
+      <p>It can also spot two problems at once, such as a misfiring coil that has damaged the catalytic converter.</p>
+      <p>When you tell it what actually fixed the car, it adjusts its odds. After the repair, run the same checks again for a before-and-after verdict.</p>
+    </div>
+    <ul class="list">
+      <li><b>Trouble codes and freeze frames</b><span>Stored, pending and permanent, with the conditions when each one set</span></li>
+      <li><b>The car's own self-tests</b><span>Parts that pass but sit near their limit, and misfire counts per cylinder</span></li>
+      <li><b>Fuel trims at idle and 2,500 rpm</b><span>The classic test that separates a vacuum leak from a fuel problem</span></li>
+      <li><b>O2 sensors and catalytic converter</b><span>A fast sweep of both sensors so the switching can be counted</span></li>
+      <li><b>Battery, starter and charging</b><span>Voltage while cranking and running</span></li>
+      <li><b>Noises</b><span>Whether a sound follows engine speed or road speed, and at what multiple</span></li>
+      <li><b>Exhaust pulses</b><span>Misfires too mild to set a code</span></li>
+      <li><b>Vibration</b><span>The phone on the seat tells a tire from the engine</span></li>
+      <li><b>Your car's history</b><span>Service records, recalls and what other owners of your model report</span></li>
+      <li><b>Photos, if you want</b><span>A plug, belt, tire or boot read by Claude, counted only once you confirm it</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="adapters">
+  <div class="wrap split">
+    <div>
+      <h2>What you need</h2>
+      <ul class="tick">
+        <li>Any ELM327-compatible Bluetooth LE adapter, or a Wi-Fi one. They cost about $20 to $80.</li>
+        <li>A car sold in the US from 1996 on. Self-tests and the fastest readings need 2008 or newer.</li>
+        <li>An iPhone for the beta. The app is built to run on Android too.</li>
+        <li class="no">Not yet: classic-Bluetooth-only adapters (iPhones can't use them), manufacturer-only modules like ABS, airbag and transmission, or diesel- and EV-specific faults.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Your data stays yours</h2>
+      <ul class="tick">
+        <li>Everything stays on your phone unless you sign in to back it up.</li>
+        <li>Recordings are analyzed on the phone and then discarded.</li>
+        <li>No ads and no tracking. Your data is never sold.</li>
+        <li>Sharing confirmed fixes to improve the app is off unless you turn it on, and it's anonymous.</li>
+        <li>Delete your account and everything synced from inside the app.</li>
+      </ul>
+      <p style="margin-top:12px"><a href="privacy.html">Read the privacy policy</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Does it replace a mechanic?</summary><p>No. It helps you walk in knowing the likely cause and what to check, or fix the simple things yourself. Brakes, steering, fuel leaks and overheating should always be looked at by a professional. Car Dx says so when they come up.</p></details>
+    <details><summary>How accurate is it?</summary><p>It ranks causes by evidence, and its starting odds come from engineering judgement and public NHTSA data. Every confirmed repair recorded in the app tunes those odds. It can still be wrong, which is why every cause comes with a way to confirm it before you spend money.</p></details>
+    <details><summary>Which adapter should I buy?</summary><p>Any adapter that says ELM327-compatible and Bluetooth LE (sometimes "BLE" or "Bluetooth 4.0/5.0") will work, as will Wi-Fi models. Car Dx doesn't sell or endorse any brand. Avoid the cheapest clones that only use classic Bluetooth, because iPhones can't connect to them.</p></details>
+    <details><summary>Can it turn off my check-engine light?</summary><p>Yes, but it asks first and saves the diagnosis before clearing. Clearing codes also resets the car's emissions self-tests, so it may fail an inspection until you've driven it for a few days. Clear codes after a repair, not instead of one.</p></details>
+    <details><summary>Is it safe to use while driving?</summary><p>The tests that need the car moving use spoken prompts, so nobody needs to look at the phone. Recordings made on the move should be done by a passenger, and only where it's safe and legal.</p></details>
+    <details><summary>When can I get it?</summary><p>It's in testing on iPhone now. Join the beta below and we'll email you when there's a build you can install.</p></details>
+  </div>
+</section>
+
+<section class="band join" id="join">
+  <div class="wrap">
+    <div>
+      <h2>Join the iPhone beta</h2>
+      <p>One email when a test build is ready, and nothing else.</p>
+    </div>
+    <form class="signup" id="signup" novalidate>
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <button class="btn" type="submit">Join</button>
+      <div class="formmsg" id="formmsg" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span class="grow">© 2026 Car Dx · Not affiliated with any vehicle manufacturer.</span>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <span>support@cardxdiagnostics.com</span>
+  </div>
+</footer>
+
+<script>
+{
+  const causes = [
+    { name: 'Vacuum / intake air leak', p: 82, why: '+ Lean at idle, improves at 2,500 rpm' },
+    { name: 'Dirty mass-air-flow sensor', p: 7 },
+    { name: 'Low fuel pressure', p: 4 },
+  ];
+  document.getElementById('causes').innerHTML = causes
+    .map((c) => `<div class="cause"><div class="r"><span>${c.name}</span><b>${c.p}%</b></div><div class="meter"><i style="width:${c.p}%"></i></div>${c.why ? `<div class="why">${c.why}</div>` : ''}</div>`)
+    .join('');
+
+  const svg = document.getElementById('scopeSvg');
+  const box = document.getElementById('scope');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let seed = 7;
+  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const draw = () => {
+    const W = box.clientWidth, H = box.clientHeight;
+    if (!W || !H) return;
+    seed = 7;
+    const mid = H * 0.62, pitch = Math.max(34, W / 14), weakEvery = 4;
+    const count = Math.ceil((W * 2) / pitch) + 2;
+    let path = '', weak = '';
+    for (let i = 0; i < count; i++) {
+      const x = i * pitch;
+      const isWeak = i % weakEvery === 2;
+      const amp = (isWeak ? 0.22 : 0.85 + rnd() * 0.15) * H * 0.5;
+      let seg = `M${x.toFixed(1)} ${mid}`;
+      for (let k = 1; k <= 12; k++) {
+        const xx = x + (k / 12) * pitch * 0.7;
+        const decay = Math.exp(-k / 3.2);
+        const yy = mid - (k % 2 ? 1 : -0.45) * amp * decay;
+        seg += ` L${xx.toFixed(1)} ${yy.toFixed(1)}`;
+      }
+      seg += ` L${(x + pitch).toFixed(1)} ${mid}`;
+      if (isWeak) weak += seg; else path += seg;
+    }
+    const grid = [0.2, 0.4, 0.6, 0.8].map((f) => `<line x1="0" x2="${W}" y1="${(H * f).toFixed(1)}" y2="${(H * f).toFixed(1)}" stroke="#2a2e33" stroke-width="1"/>`).join('');
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    svg.innerHTML = `<rect width="${W}" height="${H}" rx="10" fill="#101215"/>${grid}
+      <g id="roll"><path d="${path}" fill="none" stroke="#eef0f2" stroke-width="2.2" stroke-linejoin="round"/><path d="${weak}" fill="none" stroke="#d7202f" stroke-width="3" stroke-linejoin="round"/></g>
+      <text x="14" y="24" fill="#8b929a" font-size="13" font-family="Archivo, sans-serif">Exhaust pulses at idle · 4-cylinder</text>`;
+    const g = svg.querySelector('#roll');
+    if (!reduce && g.animate) g.animate([{ transform: 'translateX(0)' }, { transform: `translateX(${-pitch * weakEvery * 2}px)` }], { duration: 6000, iterations: Infinity });
+  };
+  const scopeRO = new ResizeObserver(draw);
+  scopeRO.observe(box);
+
+  document.getElementById('signup').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const input = document.getElementById('email');
+    const msg = document.getElementById('formmsg');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value.trim())) {
+      msg.textContent = 'Please enter a valid email address.';
+      input.focus();
+      return;
+    }
+    msg.textContent = 'Sign-ups open shortly. Until then, email support@cardxdiagnostics.com and we\'ll add you to the list.';
+  });
+}
+</script>
+</body>
+</html>

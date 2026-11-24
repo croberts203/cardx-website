@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Dx Privacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Car Dx home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#d7202f"/><path d="M4 18h4l2-7 3 12 2-8 2 4h2l1.5-2 1.5 2h7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Car Dx
+    </a>
+    <a class="link hide-s" href="index.html#how">How it works</a>
+    <a class="link" href="support.html">Support</a>
+    <a class="link" href="privacy.html">Privacy</a>
+    <a class="btn" href="index.html#join">Join the beta</a>
+  </div>
+</nav>
+
+<main class="band">
+  <div class="wrap doc">
+    <h1>Privacy policy</h1>
+    <p class="meta">Last updated November 2026</p>
+<p>Car Dx helps you diagnose car problems. This policy explains what the app collects, where it goes, and how to delete it.</p>
+<h2>Data that stays on your phone</h2>
+<p>Unless you sign in, everything stays on your phone: vehicle details (VIN, make, model, mileage), maintenance records, trouble codes, sensor readings, symptom answers, saved diagnoses and the debug log. Noise and vibration recordings are analyzed on the phone. Only the results are kept; the raw audio and motion data are discarded.</p>
+<h2>Data sent to other services</h2>
+<ul>
+<li><b>NHTSA (U.S. government):</b> if you decode a VIN or the app looks up recalls and complaints, it sends the VIN or the year/make/model to NHTSA's public APIs. Nothing else is sent.</li>
+<li><b>Backup & sync (optional, requires sign-in):</b> your email address, vehicles, maintenance records and saved diagnoses are stored in our Supabase database. Only you can access them, plus family members you invite to a specific vehicle.</li>
+<li><b>Claude features (optional, requires sign-in):</b> when you ask for a second opinion, a photo check or describe a problem, the codes, findings, your description and/or the photo are sent to Anthropic's Claude API to generate a response. We don't send your name, email or VIN to Claude. Anthropic's commercial terms govern that processing.</li>
+<li><b>Shared outcome pool (optional, off by default):</b> if you turn on "Share confirmed fixes anonymously", each confirmed repair contributes the car's make, model, year and engine size, the evidence flags and the confirmed cause. It contains no user id, email, VIN, nickname or notes, so it can't be traced back to you or deleted individually.</li>
+</ul>
+<h2>What we don't do</h2>
+<p>No ads, no tracking SDKs, no selling or sharing of data for marketing. Location is used on older Android phones only because Android requires it for Bluetooth scanning; the app does not record your location.</p>
+<h2>Deleting your data</h2>
+<ul>
+<li><b>On the phone:</b> delete a vehicle in Garage, or delete the app.</li>
+<li><b>Your account:</b> Settings → Backup & sync → <b>Delete account</b> permanently deletes your account and all synced vehicles, diagnoses, family-share links and usage records. Anonymous pool contributions (see above) are not linked to you and remain.</li>
+</ul>
+<h2>Children</h2>
+<p>Car Dx is not directed to children under 13.</p>
+<h2>Contact</h2>
+<p>Questions or requests: <b>support@cardxdiagnostics.com</b></p>
+  </div>
+</main>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span class="grow">© 2026 Car Dx · Not affiliated with any vehicle manufacturer.</span>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <span>support@cardxdiagnostics.com</span>
+  </div>
+</footer>
+</body>
+</html>

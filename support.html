@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Dx Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Car Dx home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#d7202f"/><path d="M4 18h4l2-7 3 12 2-8 2 4h2l1.5-2 1.5 2h7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Car Dx
+    </a>
+    <a class="link hide-s" href="index.html#how">How it works</a>
+    <a class="link" href="support.html">Support</a>
+    <a class="link" href="privacy.html">Privacy</a>
+    <a class="btn" href="index.html#join">Join the beta</a>
+  </div>
+</nav>
+
+<main class="band">
+  <div class="wrap doc">
+    <h1>Support</h1>
+    <p class="lead">Most problems come down to the adapter, the ignition or a permission. Start here.</p>
+
+    <h2>The app can't find my adapter</h2>
+    <ol class="howto">
+      <li>Turn the ignition to ON. Most adapters only power up when the car does, and some go to sleep after a few minutes.</li>
+      <li>Don't pair the adapter in your iPhone's Bluetooth settings. Bluetooth LE adapters connect from inside Car Dx. If you already paired it, tap "Forget this device" in iPhone Settings first.</li>
+      <li>Check that Car Dx has Bluetooth permission: iPhone Settings → Car Dx → Bluetooth.</li>
+      <li>Still nothing? Turn on "Show unnamed devices" on the Connect screen. Some adapters don't broadcast a name.</li>
+      <li>Classic-Bluetooth-only adapters (common among the cheapest clones) can't work with an iPhone at all. Look for "BLE", "Bluetooth 4.0" or "5.0" on the box, or use a Wi-Fi adapter.</li>
+    </ol>
+
+    <h2>It connects, but reading codes fails or times out</h2>
+    <ol class="howto">
+      <li>Make sure the ignition is on. Some cars only answer with the engine running.</li>
+      <li>Disconnect, unplug the adapter for ten seconds, plug it back in and reconnect.</li>
+      <li>Send us the debug log (below). It shows exactly what the adapter and car said to each other, and usually points straight at the problem.</li>
+    </ol>
+
+    <h2>Wi-Fi adapters</h2>
+    <p>Join the adapter's own Wi-Fi network in iPhone Settings first, then tap "Connect Wi-Fi adapter" in Car Dx. Most use the address 192.168.0.10 and port 35000. If yours is different, change it under Settings → Wi-Fi adapter. Allow Local Network access when iOS asks.</p>
+
+    <h2>Noise, exhaust and vibration recordings</h2>
+    <ul>
+      <li>They need engine and road speed from the adapter, so connect first.</li>
+      <li>Parked noise test: rev slowly from idle to about 3,000 rpm and back over 15 seconds.</li>
+      <li>Road-speed noises: coast in neutral, which keeps engine speed steady while road speed changes. Passenger only, and only where it's safe and legal.</li>
+      <li>Exhaust check: warm engine at idle, A/C off, outdoors. Hold the phone about a foot to the side of the tailpipe, never in the exhaust stream.</li>
+      <li>Set your number of cylinders and tire size in Garage for more accurate results.</li>
+    </ul>
+
+    <h2>Sending us a debug log</h2>
+    <div class="callout">
+      <p>In Car Dx: <b>Settings → Troubleshooting → Export debug log</b>, then choose Mail and send it to support@cardxdiagnostics.com. Include your car's year, make and model and the adapter's name. The log includes your VIN if the app read it; delete that line first if you'd rather not share it.</p>
+    </div>
+
+    <h2>Account and data</h2>
+    <ul>
+      <li><b>Delete your account:</b> Settings → Backup &amp; sync → Delete account. This removes your account and everything synced, permanently.</li>
+      <li><b>Leave a shared vehicle:</b> delete it in Garage. If you're the owner, this deletes it for everyone it's shared with.</li>
+      <li>See the <a href="privacy.html">privacy policy</a> for what is stored where.</li>
+    </ul>
+
+    <h2>Safety</h2>
+    <p>Car Dx suggests likely causes; it isn't a substitute for a qualified mechanic, especially for brakes, steering, fuel leaks or overheating. Never run an engine in a closed garage, never open a hot radiator cap, and keep clear of moving belts and fans during tests.</p>
+  </div>
+</main>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span class="grow">© 2026 Car Dx · Not affiliated with any vehicle manufacturer.</span>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <span>support@cardxdiagnostics.com</span>
+  </div>
+</footer>
+</body>
+</html>
