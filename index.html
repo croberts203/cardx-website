@@ -22,6 +22,7 @@
     <a class="link hide-s" href="#how">How it works</a>
     <a class="link hide-s" href="#checks">What it checks</a>
     <a class="link hide-s" href="#faq">FAQ</a>
+    <a class="link hide-s" href="codes.html">Code guide</a>
     <a class="link" href="support.html">Support</a>
     <a class="btn" href="#join">Join the beta</a>
   </div>
@@ -78,7 +79,7 @@
           <circle cx="134" cy="46" r="3" fill="#ffc629"/>
           <path d="M150 30 q10 -10 20 0 M155 22 q15 -15 30 0" fill="none" stroke="var(--dim)" stroke-width="3" stroke-linecap="round"/>
         </svg>
-        <div><h3>Plug in</h3><p>The OBD-II port sits under the dashboard on every car sold in the US since 1996. Turn the ignition on and Car Dx finds the adapter, whatever the brand.</p></div>
+        <div><h3>Plug in</h3><p>The OBD-II port sits under the dashboard on gasoline cars sold in the US since the 1996 model year, and diesels since 1997. Turn the ignition on and Car Dx finds the adapter, whatever the brand.</p></div>
       </div>
       <div class="step">
         <svg viewBox="0 0 240 150" aria-hidden="true">
@@ -114,6 +115,7 @@
     <div>
       <h2>A differential, not a code lookup</h2>
       <p>A trouble code says what the car noticed, not what broke. P0171 can be a cracked hose, a dirty sensor or a tired fuel pump. Car Dx weighs every piece of evidence for and against each cause, and marks down causes that can't explain what it found.</p>
+      <p><a href="codes.html">Look up a trouble code, or find out what a blinking light means</a></p>
       <p>It can also spot two problems at once, such as a misfiring coil that has damaged the catalytic converter.</p>
       <p>When you tell it what actually fixed the car, it adjusts its odds. After the repair, run the same checks again for a before-and-after verdict.</p>
     </div>
@@ -165,7 +167,7 @@
     <details><summary>Which adapter should I buy?</summary><p>Any adapter that says ELM327-compatible and Bluetooth LE (sometimes "BLE" or "Bluetooth 4.0/5.0") will work, as will Wi-Fi models. Car Dx doesn't sell or endorse any brand. Avoid the cheapest clones that only use classic Bluetooth, because iPhones can't connect to them.</p></details>
     <details><summary>Can it turn off my check-engine light?</summary><p>Yes, but it asks first and saves the diagnosis before clearing. Clearing codes also resets the car's emissions self-tests, so it may fail an inspection until you've driven it for a few days. Clear codes after a repair, not instead of one.</p></details>
     <details><summary>Is it safe to use while driving?</summary><p>The tests that need the car moving use spoken prompts, so nobody needs to look at the phone. Recordings made on the move should be done by a passenger, and only where it's safe and legal.</p></details>
-    <details><summary>When can I get it?</summary><p>It's in testing on iPhone now. Join the beta below and we'll email you when there's a build you can install.</p></details>
+    <details><summary>When can I get it?</summary><p>It's in testing on iPhone now. Beta sign-ups aren't open yet. They'll open on this page.</p></details>
   </div>
 </section>
 
@@ -173,7 +175,7 @@
   <div class="wrap">
     <div>
       <h2>Join the iPhone beta</h2>
-      <p>One email when a test build is ready, and nothing else.</p>
+      <p>Sign-ups aren't open yet, so this form doesn't save your address. When they open, you'll get one email when a test build is ready, and nothing else.</p>
     </div>
     <form class="signup" id="signup" novalidate>
       <label for="email">Email address</label>
@@ -187,6 +189,7 @@
 <footer class="band" style="padding-block:28px">
   <div class="wrap">
     <span class="grow">© 2026 Car Dx · Not affiliated with any vehicle manufacturer.</span>
+    <a href="codes.html">Code guide</a>
     <a href="support.html">Support</a>
     <a href="privacy.html">Privacy</a>
     <span>support@cardxdiagnostics.com</span>
@@ -250,7 +253,7 @@
       input.focus();
       return;
     }
-    msg.textContent = 'Sign-ups open shortly. Until then, email support@cardxdiagnostics.com and we\'ll add you to the list.';
+    msg.textContent = 'Sign-ups aren\'t open yet, so your address was not saved. Please check back here.';
   });
 }
 </script>

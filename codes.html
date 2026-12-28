@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check-engine light and trouble codes | Car Dx</title>
+<meta name="description" content="What a steady or blinking check-engine light means, what to do first, and 37 common OBD-II trouble codes in plain English, with sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Car Dx home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#d7202f"/><path d="M4 18h4l2-7 3 12 2-8 2 4h2l1.5-2 1.5 2h7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Car Dx
+    </a>
+    <a class="link hide-s" href="index.html#how">How it works</a>
+    <a class="link hide-s" href="codes.html">Code guide</a>
+    <a class="link" href="support.html">Support</a>
+    <a class="link hide-s" href="privacy.html">Privacy</a>
+    <a class="btn" href="index.html#join">Join the beta</a>
+  </div>
+</nav>
+
+<main class="band">
+  <div class="wrap doc">
+    <h1>Check-engine light and trouble codes</h1>
+    <p class="lead">What the light is telling you, what to do first, and what 37 common codes mean in plain English.</p>
+
+    <form class="lookup" id="lookup" novalidate>
+      <label for="code">Look up a code</label>
+      <input id="code" name="code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" placeholder="P0171">
+      <button class="btn" type="submit">Look up</button>
+      <div class="result" id="result" role="status" aria-live="polite"></div>
+    </form>
+
+    <h2>Is the light steady or blinking?</h2>
+    <div class="callout">
+      <p><b>Blinking: act now.</b> The EPA says it means a severe engine problem, such as a misfire that can damage the catalytic converter, is happening. It advises keeping driving to a minimum and avoiding high speed and extra weight. Oregon's inspection program discourages driving at all until it's repaired.</p>
+    </div>
+    <p><b>Steady: get it checked soon.</b> The car has detected a problem. The EPA says there's no cause for panic, but to have it serviced soon. The light alone doesn't say which part is at fault, or how serious it is.</p>
+    <p>If the car is overheating, the oil-pressure light is on, you smell fuel, or the brakes or steering feel wrong, stop somewhere safe and get help. Don't wait to read a code.</p>
+    <p class="meta">Sources: <a href="https://19january2021snapshot.epa.gov/sites/static/files/2013-08/documents/420f02016.pdf">EPA</a>, <a href="https://www.oregon.gov/deq/Vehicle-Inspection/Pages/OBD.aspx">Oregon DEQ</a>, <a href="https://ww2.arb.ca.gov/resources/fact-sheets/board-diagnostic-ii-obd-ii-systems-fact-sheet">California Air Resources Board</a></p>
+
+    <h2>Try the gas cap first</h2>
+    <p>A loose, broken or missing gas cap can turn the light on. Tighten or replace it, then drive normally. The light can go off by itself after several trips if that was the problem. If it stays on, read the code.</p>
+    <p class="meta">Sources: <a href="https://19january2021snapshot.epa.gov/sites/static/files/2013-08/documents/420f02016.pdf">EPA</a>, <a href="https://www.oregon.gov/deq/Vehicle-Inspection/Pages/OBD.aspx">Oregon DEQ</a></p>
+
+    <h2>Before you clear a code</h2>
+    <ul>
+      <li>Write the code down first, along with what the car was doing when the light came on.</li>
+      <li>Clearing codes or disconnecting the battery also resets the car's self-tests, called readiness monitors. An emissions inspection may turn you away until they've run again. New Jersey says that generally takes several days of city and highway driving. California says about a week of normal driving.</li>
+      <li>Many 2010-and-newer cars also store permanent codes. A scan tool or a disconnected battery can't erase those. The car clears them itself once it has confirmed the fault is gone.</li>
+    </ul>
+    <p class="meta">Sources: <a href="https://www.nj.gov/mvc/pdf/inspections/OwnerEdBroch.pdf">New Jersey MVC</a>, <a href="https://ww2.arb.ca.gov/resources/fact-sheets/board-diagnostic-ii-obd-ii-systems-fact-sheet">California Air Resources Board</a>, <a href="https://www.bar.ca.gov/Industry/PDTC">California Bureau of Automotive Repair</a></p>
+
+    <h2>How to read a code</h2>
+    <ul>
+      <li><b>The letter</b> is the area: P for powertrain, B for body, C for chassis, U for the network that links the car's computers.</li>
+      <li><b>The first number</b> says who defined the code. P0 codes mean the same thing on every make. P1 codes are the manufacturer's own, so look those up for your exact car.</li>
+      <li><b>The last three characters</b> narrow it down to a system and circuit.</li>
+      <li><b>Bank 1</b> is the side of the engine with cylinder 1. <b>Sensor 1</b> is the oxygen sensor before the catalytic converter, and sensor 2 is after it.</li>
+    </ul>
+
+    <h2 id="list">37 common codes</h2>
+    <p>The bold line is the standard definition. Below it is what that means. A code tells you what the car noticed, not which part to buy.</p>
+    <section class="codegroup">
+    <h3>Air and fuel</h3>
+    <dl class="codes">
+      <div id="P0101"><dt><b>P0101</b> Mass or Volume Air Flow Circuit Range/Performance Problem</dt><dd>The reading from the sensor that measures air entering the engine doesn&#x27;t fit what the computer expected.</dd></div>
+      <div id="P0113"><dt><b>P0113</b> Intake Air Temperature Circuit High Input</dt><dd>The signal from the intake air temperature sensor is higher than it should be. This is about the circuit&#x27;s signal, not proof that the air is hot.</dd></div>
+      <div id="P0117"><dt><b>P0117</b> Engine Coolant Temperature Circuit Low Input</dt><dd>The signal from the coolant temperature sensor is too low. It describes the sensor circuit, not the coolant itself.</dd></div>
+      <div id="P0118"><dt><b>P0118</b> Engine Coolant Temperature Circuit High Input</dt><dd>The signal from the coolant temperature sensor is too high. It describes the sensor circuit, not the coolant itself.</dd></div>
+      <div id="P0125"><dt><b>P0125</b> Insufficient Coolant Temperature for Closed Loop Fuel Control</dt><dd>The engine didn&#x27;t get warm enough for the computer to start correcting fuel from the oxygen sensors.</dd></div>
+      <div id="P0131"><dt><b>P0131</b> O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1)</dt><dd>The oxygen sensor&#x27;s voltage is staying low.</dd></div>
+      <div id="P0133"><dt><b>P0133</b> O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)</dt><dd>The oxygen sensor is reacting more slowly than expected.</dd></div>
+      <div id="P0135"><dt><b>P0135</b> O2 Sensor Heater Circuit Malfunction (Bank 1 Sensor 1)</dt><dd>A fault in the circuit that heats the oxygen sensor up to working temperature.</dd></div>
+      <div id="P0141"><dt><b>P0141</b> O2 Sensor Heater Circuit Malfunction (Bank 1 Sensor 2)</dt><dd>The same heater fault as P0135, on a different sensor.</dd></div>
+      <div id="P0171"><dt><b>P0171</b> System Too Lean (Bank 1)</dt><dd>Too much air or too little fuel on bank 1. An air leak, a sensor reading wrong and weak fuel delivery can all set it.</dd></div>
+      <div id="P0172"><dt><b>P0172</b> System Too Rich (Bank 1)</dt><dd>Too much fuel or too little air on bank 1.</dd></div>
+      <div id="P0174"><dt><b>P0174</b> System Too Lean (Bank 2)</dt><dd>The same as P0171, on bank 2. Seeing both together suggests looking first at things the two banks share.</dd></div>
+      <div id="P0175"><dt><b>P0175</b> System Too Rich (Bank 2)</dt><dd>The same as P0172, on bank 2.</dd></div>
+    </dl>
+    </section>
+    <section class="codegroup">
+    <h3>Misfires and engine sensors</h3>
+    <dl class="codes">
+      <div id="P0300"><dt><b>P0300</b> Random/Multiple Cylinder Misfire Detected</dt><dd>Misfires that aren&#x27;t confined to one cylinder. If the light is blinking, see the advice above.</dd></div>
+      <div id="P0301"><dt><b>P0301</b> Cylinder 1 Misfire Detected</dt><dd>Cylinder 1 is misfiring. The code names the cylinder, not the reason.</dd></div>
+      <div id="P0302"><dt><b>P0302</b> Cylinder 2 Misfire Detected</dt><dd>Cylinder 2 is misfiring. The code names the cylinder, not the reason.</dd></div>
+      <div id="P0303"><dt><b>P0303</b> Cylinder 3 Misfire Detected</dt><dd>Cylinder 3 is misfiring. The code names the cylinder, not the reason.</dd></div>
+      <div id="P0304"><dt><b>P0304</b> Cylinder 4 Misfire Detected</dt><dd>Cylinder 4 is misfiring. The code names the cylinder, not the reason.</dd></div>
+      <div id="P0325"><dt><b>P0325</b> Knock Sensor 1 Circuit Malfunction (Bank 1 or Single Sensor)</dt><dd>A fault in the circuit of the sensor that listens for engine knock. It doesn&#x27;t say the engine is knocking.</dd></div>
+      <div id="P0335"><dt><b>P0335</b> Crankshaft Position Sensor A Circuit Malfunction</dt><dd>A fault in the signal that tells the computer where the crankshaft is.</dd></div>
+      <div id="P0340"><dt><b>P0340</b> Camshaft Position Sensor Circuit Malfunction</dt><dd>A fault in the signal that tells the computer where the camshaft is.</dd></div>
+    </dl>
+    </section>
+    <section class="codegroup">
+    <h3>Emissions controls</h3>
+    <dl class="codes">
+      <div id="P0401"><dt><b>P0401</b> Exhaust Gas Recirculation Flow Insufficient Detected</dt><dd>Less exhaust gas is being fed back into the engine than expected.</dd></div>
+      <div id="P0402"><dt><b>P0402</b> Exhaust Gas Recirculation Flow Excessive Detected</dt><dd>More exhaust gas is being fed back into the engine than expected.</dd></div>
+      <div id="P0411"><dt><b>P0411</b> Secondary Air Injection System Incorrect Flow Detected</dt><dd>The system that adds air to the exhaust isn&#x27;t flowing as expected.</dd></div>
+      <div id="P0420"><dt><b>P0420</b> Catalyst System Efficiency Below Threshold (Bank 1)</dt><dd>The catalytic converter on bank 1 isn&#x27;t measuring up. Rule out misfires, exhaust leaks and sensor faults before buying a converter.</dd></div>
+      <div id="P0430"><dt><b>P0430</b> Catalyst System Efficiency Below Threshold (Bank 2)</dt><dd>The same as P0420, on bank 2.</dd></div>
+      <div id="P0440"><dt><b>P0440</b> Evaporative Emission Control System Malfunction</dt><dd>A general fault in the system that keeps fuel vapor from escaping.</dd></div>
+      <div id="P0441"><dt><b>P0441</b> Evaporative Emission Control System Incorrect Purge Flow</dt><dd>Stored fuel vapor isn&#x27;t flowing to the engine as expected.</dd></div>
+      <div id="P0442"><dt><b>P0442</b> Evaporative Emission Control System Leak Detected (small leak)</dt><dd>A small fuel-vapor leak. Check the gas cap first.</dd></div>
+      <div id="P0446"><dt><b>P0446</b> Evaporative Emission Control System Vent Control Circuit Malfunction</dt><dd>A fault in the circuit that controls the fuel-vapor system&#x27;s vent.</dd></div>
+      <div id="P0455"><dt><b>P0455</b> Evaporative Emission Control System Leak Detected (gross leak)</dt><dd>A large fuel-vapor leak. Check that the gas cap is there and tight.</dd></div>
+    </dl>
+    </section>
+    <section class="codegroup">
+    <h3>Speed, idle, power and transmission</h3>
+    <dl class="codes">
+      <div id="P0500"><dt><b>P0500</b> Vehicle Speed Sensor Malfunction</dt><dd>The computer isn&#x27;t getting a believable road-speed signal.</dd></div>
+      <div id="P0505"><dt><b>P0505</b> Idle Control System Malfunction</dt><dd>A fault in the system that controls idle speed.</dd></div>
+      <div id="P0506"><dt><b>P0506</b> Idle Control System RPM Lower Than Expected</dt><dd>The engine is idling slower than the computer wants.</dd></div>
+      <div id="P0507"><dt><b>P0507</b> Idle Control System RPM Higher Than Expected</dt><dd>The engine is idling faster than the computer wants.</dd></div>
+      <div id="P0562"><dt><b>P0562</b> System Voltage Low</dt><dd>The car&#x27;s electrical supply is reading low.</dd></div>
+      <div id="P0700"><dt><b>P0700</b> Transmission Control System Malfunction</dt><dd>The transmission&#x27;s controls have reported a fault. Details are usually held in the transmission module, which Car Dx doesn&#x27;t read yet.</dd></div>
+    </dl>
+    </section>
+    <p class="meta">Definitions: <a href="https://www.dmv.de.gov/vehicleservices/inspections/pdfs/dtc_list.pdf">Delaware DMV trouble code list</a>, with scanning errors corrected. Delaware notes that generic codes may not apply to every vehicle and that its list isn't meant for repairs. The plain-English notes are ours. Always check the service information for your car.</p>
+  </div>
+</main>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span class="grow">© 2026 Car Dx · Not affiliated with any vehicle manufacturer.</span>
+    <a href="codes.html">Code guide</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <span>support@cardxdiagnostics.com</span>
+  </div>
+</footer>
+<script>
+{
+  const AREA = { P: 'powertrain (engine and transmission)', B: 'body', C: 'chassis', U: 'the network linking the car\'s computers' };
+  const GROUP = { 1: 'fuel and air metering', 2: 'fuel and air metering, injector circuit', 3: 'ignition system or misfire', 4: 'emissions controls', 5: 'speed and idle control', 6: 'computer output circuits', 7: 'transmission', 8: 'transmission' };
+  const input = document.getElementById('code');
+  const out = document.getElementById('result');
+  const say = (title, text) => {
+    const b = document.createElement('b'), p = document.createElement('p');
+    b.textContent = title; p.textContent = text;
+    out.replaceChildren(b, p);
+  };
+  const look = () => {
+    let c = input.value.toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/^([PBCU])O/, '$10');
+    if (/^[0-3][0-9A-F]{3}$/.test(c)) c = 'P' + c;
+    if (!/^[PBCU][0-3][0-9A-F]{3}$/.test(c)) {
+      say('That doesn\'t look like a trouble code.', 'Codes are a letter (P, B, C or U) and four characters, such as P0171.');
+      return;
+    }
+    const row = document.getElementById(c);
+    if (row) {
+      say(row.querySelector('dt').textContent, row.querySelector('dd').textContent);
+      return;
+    }
+    let t = 'Area: ' + AREA[c[0]] + '. ';
+    if (c.startsWith('P0')) t += 'This is a standard code' + (GROUP[c[2]] ? ' in the group for ' + GROUP[c[2]] : '') + '. ';
+    else if (c[1] === '1') t += 'This is a manufacturer\'s own code, so its meaning depends on the make. ';
+    say(c + ' isn\'t in our list yet.', t + 'Look it up in the service information for your exact year, make and model.');
+  };
+  document.getElementById('lookup').addEventListener('submit', (e) => { e.preventDefault(); look(); });
+}
+</script>
+</body>
+</html>
