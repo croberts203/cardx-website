@@ -5,7 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Check-engine light and trouble codes | Car Dx</title>
 <link rel="canonical" href="https://croberts203.github.io/cardx-website/codes.html">
-<meta name="description" content="What a steady or blinking check-engine light means, what to do first, and 37 common OBD-II trouble codes in plain English, with sources.">
+<meta name="description" content="What a steady or blinking check-engine light means, what to do first, and 40 common OBD-II trouble codes in plain English, with sources.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Car Dx">
+<meta property="og:title" content="Check-engine light and trouble codes">
+<meta property="og:description" content="What a steady or blinking light means, what to do first, and 40 common codes in plain English.">
+<meta property="og:url" content="https://croberts203.github.io/cardx-website/codes.html">
+<meta property="og:image" content="https://croberts203.github.io/cardx-website/share.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
@@ -30,7 +37,7 @@
 <main class="band">
   <div class="wrap doc">
     <h1>Check-engine light and trouble codes</h1>
-    <p class="lead">What the light is telling you, what to do first, and what 37 common codes mean in plain English.</p>
+    <p class="lead">What the light is telling you, what to do first, and what 40 common codes mean in plain English.</p>
 
     <form class="lookup" id="lookup" novalidate>
       <label for="code">Look up a code</label>
@@ -46,6 +53,16 @@
     <p><b>Steady: get it checked soon.</b> The car has detected a problem. The EPA says there's no cause for panic, but to have it serviced soon. The light alone doesn't say which part is at fault, or how serious it is.</p>
     <p>If the car is overheating, the oil-pressure light is on, you smell fuel, or the brakes or steering feel wrong, stop somewhere safe and get help. Don't wait to read a code.</p>
     <p class="meta">Sources: <a href="https://19january2021snapshot.epa.gov/sites/static/files/2013-08/documents/420f02016.pdf">EPA</a>, <a href="https://www.oregon.gov/deq/Vehicle-Inspection/Pages/OBD.aspx">Oregon DEQ</a>, <a href="https://ww2.arb.ca.gov/resources/fact-sheets/board-diagnostic-ii-obd-ii-systems-fact-sheet">California Air Resources Board</a></p>
+
+    <h2>The codes people look up most</h2>
+    <ul class="guides">
+      <li><a href="check-engine-light-blinking.html">Blinking check-engine light <span>What to do in the next few minutes</span></a></li>
+      <li><a href="p0420.html">P0420 and P0430 <span>Catalytic converter: what to check before you buy one</span></a></li>
+      <li><a href="p0171.html">P0171 and P0174 <span>Running lean, with a fuel-trim helper</span></a></li>
+      <li><a href="p0300.html">P0300 to P0308 <span>Misfires and the coil-swap test</span></a></li>
+      <li><a href="evap-leak-codes.html">P0455, P0442, P0456 and P0457 <span>Fuel-vapor leaks and the gas cap</span></a></li>
+      <li><a href="p0128.html">P0128 <span>Slow warm-up: thermostat or low coolant</span></a></li>
+    </ul>
 
     <h2>Try the gas cap first</h2>
     <p>A loose, broken or missing gas cap can turn the light on. Tighten or replace it, then drive normally. The light can go off by itself after several trips if that was the problem. If it stays on, read the code.</p>
@@ -67,7 +84,7 @@
       <li><b>Bank 1</b> is the side of the engine with cylinder 1. <b>Sensor 1</b> is the oxygen sensor before the catalytic converter, and sensor 2 is after it.</li>
     </ul>
 
-    <h2 id="list">37 common codes</h2>
+    <h2 id="list">40 common codes</h2>
     <p>The bold line is the standard definition. Below it is what that means. A code tells you what the car noticed, not which part to buy.</p>
     <section class="codegroup">
     <h3>Air and fuel</h3>
@@ -77,24 +94,25 @@
       <div id="P0117"><dt><b>P0117</b> Engine Coolant Temperature Circuit Low Input</dt><dd>The signal from the coolant temperature sensor is too low. It describes the sensor circuit, not the coolant itself.</dd></div>
       <div id="P0118"><dt><b>P0118</b> Engine Coolant Temperature Circuit High Input</dt><dd>The signal from the coolant temperature sensor is too high. It describes the sensor circuit, not the coolant itself.</dd></div>
       <div id="P0125"><dt><b>P0125</b> Insufficient Coolant Temperature for Closed Loop Fuel Control</dt><dd>The engine didn&#x27;t get warm enough for the computer to start correcting fuel from the oxygen sensors.</dd></div>
+      <div id="P0128"><dt><b>P0128</b> Coolant Temperature Below Thermostat Regulating Temperature</dt><dd>The engine is warming up too slowly. Often a thermostat stuck open, but check the coolant level first, with the engine cold. <a href="p0128.html">What to check for P0128</a></dd></div>
       <div id="P0131"><dt><b>P0131</b> O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1)</dt><dd>The oxygen sensor&#x27;s voltage is staying low.</dd></div>
       <div id="P0133"><dt><b>P0133</b> O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)</dt><dd>The oxygen sensor is reacting more slowly than expected.</dd></div>
       <div id="P0135"><dt><b>P0135</b> O2 Sensor Heater Circuit Malfunction (Bank 1 Sensor 1)</dt><dd>A fault in the circuit that heats the oxygen sensor up to working temperature.</dd></div>
       <div id="P0141"><dt><b>P0141</b> O2 Sensor Heater Circuit Malfunction (Bank 1 Sensor 2)</dt><dd>The same heater fault as P0135, on a different sensor.</dd></div>
-      <div id="P0171"><dt><b>P0171</b> System Too Lean (Bank 1)</dt><dd>Too much air or too little fuel on bank 1. An air leak, a sensor reading wrong and weak fuel delivery can all set it.</dd></div>
+      <div id="P0171"><dt><b>P0171</b> System Too Lean (Bank 1)</dt><dd>Too much air or too little fuel on bank 1. An air leak, a sensor reading wrong and weak fuel delivery can all set it. <a href="p0171.html">What to check for P0171</a></dd></div>
       <div id="P0172"><dt><b>P0172</b> System Too Rich (Bank 1)</dt><dd>Too much fuel or too little air on bank 1.</dd></div>
-      <div id="P0174"><dt><b>P0174</b> System Too Lean (Bank 2)</dt><dd>The same as P0171, on bank 2. Seeing both together suggests looking first at things the two banks share.</dd></div>
+      <div id="P0174"><dt><b>P0174</b> System Too Lean (Bank 2)</dt><dd>The same as P0171, on bank 2. Seeing both together suggests looking first at things the two banks share. <a href="p0171.html">What to check for P0174</a></dd></div>
       <div id="P0175"><dt><b>P0175</b> System Too Rich (Bank 2)</dt><dd>The same as P0172, on bank 2.</dd></div>
     </dl>
     </section>
     <section class="codegroup">
     <h3>Misfires and engine sensors</h3>
     <dl class="codes">
-      <div id="P0300"><dt><b>P0300</b> Random/Multiple Cylinder Misfire Detected</dt><dd>Misfires that aren&#x27;t confined to one cylinder. If the light is blinking, see the advice above.</dd></div>
-      <div id="P0301"><dt><b>P0301</b> Cylinder 1 Misfire Detected</dt><dd>Cylinder 1 is misfiring. The code names the cylinder, not the reason.</dd></div>
-      <div id="P0302"><dt><b>P0302</b> Cylinder 2 Misfire Detected</dt><dd>Cylinder 2 is misfiring. The code names the cylinder, not the reason.</dd></div>
-      <div id="P0303"><dt><b>P0303</b> Cylinder 3 Misfire Detected</dt><dd>Cylinder 3 is misfiring. The code names the cylinder, not the reason.</dd></div>
-      <div id="P0304"><dt><b>P0304</b> Cylinder 4 Misfire Detected</dt><dd>Cylinder 4 is misfiring. The code names the cylinder, not the reason.</dd></div>
+      <div id="P0300"><dt><b>P0300</b> Random/Multiple Cylinder Misfire Detected</dt><dd>Misfires that aren&#x27;t confined to one cylinder. If the light is blinking, see the advice above. <a href="p0300.html">What to check for P0300</a></dd></div>
+      <div id="P0301"><dt><b>P0301</b> Cylinder 1 Misfire Detected</dt><dd>Cylinder 1 is misfiring. The code names the cylinder, not the reason. <a href="p0300.html">What to check for P0301</a></dd></div>
+      <div id="P0302"><dt><b>P0302</b> Cylinder 2 Misfire Detected</dt><dd>Cylinder 2 is misfiring. The code names the cylinder, not the reason. <a href="p0300.html">What to check for P0302</a></dd></div>
+      <div id="P0303"><dt><b>P0303</b> Cylinder 3 Misfire Detected</dt><dd>Cylinder 3 is misfiring. The code names the cylinder, not the reason. <a href="p0300.html">What to check for P0303</a></dd></div>
+      <div id="P0304"><dt><b>P0304</b> Cylinder 4 Misfire Detected</dt><dd>Cylinder 4 is misfiring. The code names the cylinder, not the reason. <a href="p0300.html">What to check for P0304</a></dd></div>
       <div id="P0325"><dt><b>P0325</b> Knock Sensor 1 Circuit Malfunction (Bank 1 or Single Sensor)</dt><dd>A fault in the circuit of the sensor that listens for engine knock. It doesn&#x27;t say the engine is knocking.</dd></div>
       <div id="P0335"><dt><b>P0335</b> Crankshaft Position Sensor A Circuit Malfunction</dt><dd>A fault in the signal that tells the computer where the crankshaft is.</dd></div>
       <div id="P0340"><dt><b>P0340</b> Camshaft Position Sensor Circuit Malfunction</dt><dd>A fault in the signal that tells the computer where the camshaft is.</dd></div>
@@ -106,13 +124,15 @@
       <div id="P0401"><dt><b>P0401</b> Exhaust Gas Recirculation Flow Insufficient Detected</dt><dd>Less exhaust gas is being fed back into the engine than expected.</dd></div>
       <div id="P0402"><dt><b>P0402</b> Exhaust Gas Recirculation Flow Excessive Detected</dt><dd>More exhaust gas is being fed back into the engine than expected.</dd></div>
       <div id="P0411"><dt><b>P0411</b> Secondary Air Injection System Incorrect Flow Detected</dt><dd>The system that adds air to the exhaust isn&#x27;t flowing as expected.</dd></div>
-      <div id="P0420"><dt><b>P0420</b> Catalyst System Efficiency Below Threshold (Bank 1)</dt><dd>The catalytic converter on bank 1 isn&#x27;t measuring up. Rule out misfires, exhaust leaks and sensor faults before buying a converter.</dd></div>
-      <div id="P0430"><dt><b>P0430</b> Catalyst System Efficiency Below Threshold (Bank 2)</dt><dd>The same as P0420, on bank 2.</dd></div>
+      <div id="P0420"><dt><b>P0420</b> Catalyst System Efficiency Below Threshold (Bank 1)</dt><dd>The catalytic converter on bank 1 isn&#x27;t measuring up. Rule out misfires, exhaust leaks and sensor faults before buying a converter. <a href="p0420.html">What to check for P0420</a></dd></div>
+      <div id="P0430"><dt><b>P0430</b> Catalyst System Efficiency Below Threshold (Bank 2)</dt><dd>The same as P0420, on bank 2. <a href="p0420.html">What to check for P0430</a></dd></div>
       <div id="P0440"><dt><b>P0440</b> Evaporative Emission Control System Malfunction</dt><dd>A general fault in the system that keeps fuel vapor from escaping.</dd></div>
-      <div id="P0441"><dt><b>P0441</b> Evaporative Emission Control System Incorrect Purge Flow</dt><dd>Stored fuel vapor isn&#x27;t flowing to the engine as expected.</dd></div>
-      <div id="P0442"><dt><b>P0442</b> Evaporative Emission Control System Leak Detected (small leak)</dt><dd>A small fuel-vapor leak. Check the gas cap first.</dd></div>
-      <div id="P0446"><dt><b>P0446</b> Evaporative Emission Control System Vent Control Circuit Malfunction</dt><dd>A fault in the circuit that controls the fuel-vapor system&#x27;s vent.</dd></div>
-      <div id="P0455"><dt><b>P0455</b> Evaporative Emission Control System Leak Detected (gross leak)</dt><dd>A large fuel-vapor leak. Check that the gas cap is there and tight.</dd></div>
+      <div id="P0441"><dt><b>P0441</b> Evaporative Emission Control System Incorrect Purge Flow</dt><dd>Stored fuel vapor isn&#x27;t flowing to the engine as expected. <a href="evap-leak-codes.html">What to check for P0441</a></dd></div>
+      <div id="P0442"><dt><b>P0442</b> Evaporative Emission Control System Leak Detected (small leak)</dt><dd>A small fuel-vapor leak. Check the gas cap first. <a href="evap-leak-codes.html">What to check for P0442</a></dd></div>
+      <div id="P0446"><dt><b>P0446</b> Evaporative Emission Control System Vent Control Circuit Malfunction</dt><dd>A fault in the circuit that controls the fuel-vapor system&#x27;s vent. <a href="evap-leak-codes.html">What to check for P0446</a></dd></div>
+      <div id="P0455"><dt><b>P0455</b> Evaporative Emission Control System Leak Detected (gross leak)</dt><dd>A large fuel-vapor leak. Check that the gas cap is there and tight. <a href="evap-leak-codes.html">What to check for P0455</a></dd></div>
+      <div id="P0456"><dt><b>P0456</b> Evaporative Emission System Leak Detected (very small leak)</dt><dd>A very small fuel-vapor leak. Check the gas cap and its seal first. <a href="evap-leak-codes.html">What to check for P0456</a></dd></div>
+      <div id="P0457"><dt><b>P0457</b> Evaporative Emission System Leak Detected (fuel cap loose or missing)</dt><dd>The fuel-vapor system leaked in a way that suggests the gas cap. Tighten or replace it. <a href="evap-leak-codes.html">What to check for P0457</a></dd></div>
     </dl>
     </section>
     <section class="codegroup">
@@ -126,7 +146,7 @@
       <div id="P0700"><dt><b>P0700</b> Transmission Control System Malfunction</dt><dd>The transmission&#x27;s controls have reported a fault. Details are usually held in the transmission module, which Car Dx doesn&#x27;t read yet.</dd></div>
     </dl>
     </section>
-    <p class="meta">Definitions: <a href="https://www.dmv.de.gov/vehicleservices/inspections/pdfs/dtc_list.pdf">Delaware DMV trouble code list</a>, with scanning errors corrected. Delaware notes that generic codes may not apply to every vehicle and that its list isn't meant for repairs. The plain-English notes are ours. Always check the service information for your car.</p>
+    <p class="meta">Definitions: <a href="https://www.dmv.de.gov/vehicleservices/inspections/pdfs/dtc_list.pdf">Delaware DMV trouble code list</a>, with scanning errors corrected. P0128, P0456 and P0457 come from <a href="https://www.oreillyauto.com/how-to-hub/check-engine-light-code-p0128-coolant-temperature-below-thermostat">O'Reilly Auto Parts</a>, <a href="https://repairpal.com/obd-ii-code-p0456-evaporative">RepairPal</a> and <a href="https://www.snapon.com/EN/US/Diagnostics/News-Center/Technical-Focus-Archive/EVAP-system-operation">Snap-on</a>. Delaware notes that generic codes may not apply to every vehicle and that its list isn't meant for repairs. The plain-English notes are ours. Always check the service information for your car.</p>
   </div>
 </main>
 
@@ -159,7 +179,10 @@
     }
     const row = document.getElementById(c);
     if (row) {
-      say(row.querySelector('dt').textContent, row.querySelector('dd').textContent);
+      const dd = row.querySelector('dd').cloneNode(true), more = dd.querySelector('a');
+      if (more) more.remove();
+      say(row.querySelector('dt').textContent, dd.textContent.trim());
+      if (more) { const p = document.createElement('p'); p.append(more); out.append(p); }
       return;
     }
     let t = 'Area: ' + AREA[c[0]] + '. ';
