@@ -1,6 +1,8 @@
 // Builds the in-depth code pages (p0420.html and friends), check-engine-light-blinking.html and sitemap.xml.
+// The dashboard-light pages have their text in tools/lights.mjs.
 // Run: node tools/build-codes.mjs      Edit the text here, never in the generated pages.
 import { writeFileSync } from 'node:fs';
+import { pages as lightPages, sources as lightSources } from './lights.mjs';
 const BASE = 'https://croberts203.github.io/cardx-website/';
 const S = {
   epa: ['EPA: On-board diagnostics fact sheet', 'https://19january2021snapshot.epa.gov/sites/static/files/2013-08/documents/420f02016.pdf'],
@@ -232,6 +234,9 @@ const pages = [
   checks: ['Check in this order', ['Engine cold: check the coolant level against the marks on the reservoir', 'If it\'s low, look for a leak. Top up only with the coolant your owner\'s manual names', 'Listen for a radiator fan that runs all the time, even with a cold engine', 'With a scan tool and a cold engine, coolant temperature should read close to the outside temperature', 'Drive for 10 minutes and read it again. Samarins gives 180 to 220°F (82 to 105°C) as normal', 'Ask about service bulletins and software updates for your car', 'If the level and the readings check out, the thermostat is usually replaced. It\'s hard to test in place']],
   related: ['evap-leak-codes', 'p0171', 'p0300'], src: ['or128', 'sam128', 'volvo', 'honda', 'kia'] },
 ];
+pages.push(...lightPages);
+Object.assign(S, lightSources);
+const parent = (p) => p.crumb || ['codes.html', 'Code guide'];
 const esc = (s) => s.replace(/&(?!\w+;)/g, '&amp;').replace(/"/g, '&quot;');
 const by = Object.fromEntries(pages.map((p) => [p.file.replace('.html', ''), p]));
 const page = (p) => `<!DOCTYPE html>
@@ -255,7 +260,7 @@ const page = (p) => `<!DOCTYPE html>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="styles.css">
-<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Car Dx', item: BASE }, { '@type': 'ListItem', position: 2, name: 'Code guide', item: BASE + 'codes.html' }, { '@type': 'ListItem', position: 3, name: p.nav, item: BASE + p.file }] })}</script>
+<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Car Dx', item: BASE }, { '@type': 'ListItem', position: 2, name: parent(p)[1], item: BASE + parent(p)[0] }, { '@type': 'ListItem', position: 3, name: p.nav, item: BASE + p.file }] })}</script>
 </head>
 <body>
 <nav class="nav" aria-label="Main">
@@ -273,7 +278,7 @@ const page = (p) => `<!DOCTYPE html>
 
 <main class="band">
   <article class="wrap doc">
-    <p class="crumb"><a href="codes.html">Code guide</a> / ${p.nav}</p>
+    <p class="crumb"><a href="${parent(p)[0]}">${parent(p)[1]}</a> / ${p.nav}</p>
     <h1>${p.h1}</h1>
     <p class="lead">${p.lead}</p>
     <div class="callout"><p><b>${p.now[0]}.</b> ${p.now[1]}</p></div>
@@ -290,7 +295,7 @@ ${p.related.map((r) => `      <li><a href="${by[r].file}">${by[r].h1}</a></li>`)
       <li><a href="codes.html">All common codes, with a lookup</a></li>
     </ul>
     <div class="callout noprint"><p><b>About Car Dx.</b> It's an app that reads your codes, runs guided tests and ranks the likely causes. It's in testing on iPhone, and sign-ups aren't open yet. <a href="index.html">See how it works</a></p></div>
-    <p class="meta">Sources: ${p.src.map((k) => `<a href="${S[k][1]}">${S[k][0]}</a>`).join(', ')}.${p.note ? ' ' + p.note : ''} General information, last checked December 29, 2026. It isn't a diagnosis of your car, so follow the service information for your exact model.</p>
+    <p class="meta">Sources: ${p.src.map((k) => `<a href="${S[k][1]}">${S[k][0]}</a>`).join(', ')}.${p.note ? ' ' + p.note : ''} General information, last checked ${p.checked || 'December 29, 2026'}. It isn't a diagnosis of your car, so follow the service information for your exact model.</p>
   </article>
 </main>
 
