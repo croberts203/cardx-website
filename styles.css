@@ -168,3 +168,14 @@ footer .grow{margin-right:auto}
 .lights b,.lights span{display:block}
 .lights span{color:var(--dim)}
 .lights .act{color:var(--ink);margin-top:4px}
+
+/* tools with Amazon links */
+.tools{list-style:none;padding:0;margin:0 0 1em}
+.tools li{border-top:1px solid var(--line);padding:14px 0;margin:0}
+.tools b,.tools span{display:block}
+.tools b{font-size:18px}
+.tools span{color:var(--dim)}
+.tools .warn{color:var(--ink);margin-top:4px}
+.tools .buy a{display:inline-block;padding:10px 0;font-weight:700}
+.tools small{margin-left:8px;color:var(--dim);font-size:14.5px}
+footer .assoc{flex-basis:100%}

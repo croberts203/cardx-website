@@ -3,6 +3,7 @@
 // Run: node tools/build-codes.mjs      Edit the text here, never in the generated pages.
 import { writeFileSync } from 'node:fs';
 import { pages as lightPages, sources as lightSources } from './lights.mjs';
+import { page as shopPage, sources as shopSources, block as shopBlock, DISCLOSE } from './shop.mjs';
 const BASE = 'https://croberts203.github.io/cardx-website/';
 const S = {
   epa: ['EPA: On-board diagnostics fact sheet', 'https://19january2021snapshot.epa.gov/sites/static/files/2013-08/documents/420f02016.pdf'],
@@ -234,8 +235,8 @@ const pages = [
   checks: ['Check in this order', ['Engine cold: check the coolant level against the marks on the reservoir', 'If it\'s low, look for a leak. Top up only with the coolant your owner\'s manual names', 'Listen for a radiator fan that runs all the time, even with a cold engine', 'With a scan tool and a cold engine, coolant temperature should read close to the outside temperature', 'Drive for 10 minutes and read it again. Samarins gives 180 to 220°F (82 to 105°C) as normal', 'Ask about service bulletins and software updates for your car', 'If the level and the readings check out, the thermostat is usually replaced. It\'s hard to test in place']],
   related: ['evap-leak-codes', 'p0171', 'p0300'], src: ['or128', 'sam128', 'volvo', 'honda', 'kia'] },
 ];
-pages.push(...lightPages);
-Object.assign(S, lightSources);
+pages.push(...lightPages, shopPage);
+Object.assign(S, lightSources, shopSources);
 const parent = (p) => p.crumb || ['codes.html', 'Code guide'];
 const esc = (s) => s.replace(/&(?!\w+;)/g, '&amp;').replace(/"/g, '&quot;');
 const by = Object.fromEntries(pages.map((p) => [p.file.replace('.html', ''), p]));
@@ -289,7 +290,7 @@ ${p.checks[1].map((c) => `      <li><label><input type="checkbox"> <span>${c}</s
     </ul>
     <p class="noprint"><button class="btn ghost" type="button" onclick="print()">Print this page</button></p>
 ${p.after || ''}
-    <h2 class="noprint">Related</h2>
+${shopBlock(p.file)}    <h2 class="noprint">Related</h2>
     <ul class="noprint">
 ${p.related.map((r) => `      <li><a href="${by[r].file}">${by[r].h1}</a></li>`).join('\n')}
       <li><a href="codes.html">All common codes, with a lookup</a></li>
@@ -303,9 +304,11 @@ ${p.related.map((r) => `      <li><a href="${by[r].file}">${by[r].h1}</a></li>`)
   <div class="wrap">
     <span class="grow">© 2026 Car Dx · Not affiliated with any vehicle manufacturer.</span>
     <a href="codes.html">Code guide</a>
+    <a href="car-diagnostic-tools.html">Tools</a>
     <a href="support.html">Support</a>
     <a href="privacy.html">Privacy</a>
     <span>support@cardxdiagnostics.com</span>
+    <span class="assoc">${DISCLOSE}</span>
   </div>
 </footer>${p.script ? `\n<script>${p.script}\n</script>` : ''}
 </body>
